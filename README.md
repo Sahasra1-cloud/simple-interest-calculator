@@ -21,3 +21,4 @@ Output:
 
 ## Author
 Sahasra Shivani Adepu
+Fixed typo in README 
