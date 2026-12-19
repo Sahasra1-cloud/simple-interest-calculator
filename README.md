@@ -1,17 +1,23 @@
 # Simple Interest Calculator
 
-A simple Python program to calculate Simple Interest.
+A calculator that calculates simple interest given principal, annual rate of interest and time period in years.
 
-## Formula
-Simple Interest = (Principal * Rate * Time) / 100
+## Input
+- p, principal amount
+- t, time period in years
+- r, annual rate of interest
 
-Where:
-- **P** = Principal Amount
-- **R** = Rate of Interest per year (%)
-- **T** = Time in years
+## Output
+- simple interest = p*t*r/100
 
-Total Amount = Principal + Simple Interest
+## Example
+Input:
+p = 1000
+t = 5
+r = 5
 
-## How to Run
-```bash
-python simple_interest.py
+Output:
+250
+
+## Author
+Sahasra Shivani Adepu
