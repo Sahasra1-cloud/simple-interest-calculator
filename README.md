@@ -1,19 +1,17 @@
 # Simple Interest Calculator
 
-A simple interest calculator that computes interest earned or payable over a given time period.
+A simple Python program to calculate Simple Interest.
 
 ## Formula
-- **Simple Interest (SI)** = `(P × R × T) / 100`
-- **Total Amount (A)** = `P + SI`
-  - `P` = Principal amount
-  - `R` = Annual rate of interest (in %)
-  - `T` = Time period (in years)
+Simple Interest = (Principal * Rate * Time) / 100
 
-## Example
-- Principal (`P`): `1000`
-- Rate (`R`): `5%`
-- Time (`T`): `2` years
-- Simple Interest (`SI`): `(1000 × 5 × 2) / 100 = 100`
+Where:
+- **P** = Principal Amount
+- **R** = Rate of Interest per year (%)
+- **T** = Time in years
 
-## How to Use
-Describe how to run your code or use the calculator (e.g., command to run your script or steps to open the app).
+Total Amount = Principal + Simple Interest
+
+## How to Run
+```bash
+python simple_interest.py
